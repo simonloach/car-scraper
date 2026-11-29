@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-11-28T14:51:08.374829",
+    "last_updated": "2026-11-29T14:51:04.717689",
     "total_listings": 24,
     "model": "toyota-gr86"
   },
@@ -598,9 +598,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/toyota-gr86-ID6IhN9a.html",
       "model": "toyota-gr86",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "first_scrape_timestamp": 1793275368,
-      "last_scrape_timestamp": 1795877468,
+      "last_scrape_timestamp": 1795963864,
       "price_readings": [
         [
           1793275368,
@@ -646,7 +646,7 @@
         ]
       ],
       "price_change": -12000,
-      "active": true,
+      "active": false,
       "short_description": "Toyota GR86 stan idealny",
       "fuel_type": "petrol",
       "gearbox": "manual",
@@ -668,9 +668,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/toyota-gr86-ID6Ij4In.html",
       "model": "toyota-gr86",
       "first_seen": "2026-11-03",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "first_scrape_timestamp": 1793712166,
-      "last_scrape_timestamp": 1795877468,
+      "last_scrape_timestamp": 1795963864,
       "price_readings": [
         [
           1793712166,
@@ -743,9 +743,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/toyota-gr86-ID6IhEPY.html",
       "model": "toyota-gr86",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "first_scrape_timestamp": 1794577412,
-      "last_scrape_timestamp": 1795877468,
+      "last_scrape_timestamp": 1795963864,
       "price_readings": [
         [
           1794577412,
@@ -776,9 +776,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/toyota-gr86-ID6IjToT.html",
       "model": "toyota-gr86",
       "first_seen": "2026-11-15",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "first_scrape_timestamp": 1794748520,
-      "last_scrape_timestamp": 1795877468,
+      "last_scrape_timestamp": 1795963864,
       "price_readings": [
         [
           1794748520,
