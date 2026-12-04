@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_updated": "2026-12-03T05:59:26.660693",
-    "total_listings": 96,
+    "last_updated": "2026-12-04T06:39:33.584720",
+    "total_listings": 98,
     "model": "mazda-mx-5"
   },
   "listings": {
@@ -1436,9 +1436,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/mazda-mx-5-ID6I9i4j.html",
       "model": "mazda-mx-5",
       "first_seen": "2026-07-13",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "first_scrape_timestamp": 1783932872,
-      "last_scrape_timestamp": 1796277566,
+      "last_scrape_timestamp": 1796366373,
       "price_readings": [
         [
           1783932872,
@@ -2788,9 +2788,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/mazda-mx-5-ID6Ihja0.html",
       "model": "mazda-mx-5",
       "first_seen": "2026-10-12",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "first_scrape_timestamp": 1791813803,
-      "last_scrape_timestamp": 1796277566,
+      "last_scrape_timestamp": 1796366373,
       "price_readings": [
         [
           1791813803,
@@ -3071,22 +3071,26 @@
       "internal_id": 85,
       "title": "Mazda MX-5 RF SKYACTIV-G 184 Exclusive-Line",
       "initial_price": 87500,
-      "current_price": 87500,
+      "current_price": 82500,
       "year": 2018,
       "mileage": 63267,
       "url": "https://www.otomoto.pl/osobowe/oferta/mazda-mx-5-ID6Ijeah.html",
       "model": "mazda-mx-5",
       "first_seen": "2026-11-05",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "first_scrape_timestamp": 1793886473,
-      "last_scrape_timestamp": 1796277566,
+      "last_scrape_timestamp": 1796366373,
       "price_readings": [
         [
           1793886473,
           87500
+        ],
+        [
+          1796366373,
+          82500
         ]
       ],
-      "price_change": 0,
+      "price_change": -5000,
       "active": true,
       "version": "RF SKYACTIV-G 184 Exclusive-Line",
       "short_description": "mx5 RF nd2 2018, 206 KM",
@@ -3110,9 +3114,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/mazda-mx-5-ID6IjdDy.html",
       "model": "mazda-mx-5",
       "first_seen": "2026-11-05",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "first_scrape_timestamp": 1793886473,
-      "last_scrape_timestamp": 1796277566,
+      "last_scrape_timestamp": 1796366373,
       "price_readings": [
         [
           1793886473,
@@ -3143,9 +3147,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/mazda-mx-5-ID6IjdSB.html",
       "model": "mazda-mx-5",
       "first_seen": "2026-11-05",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "first_scrape_timestamp": 1793886473,
-      "last_scrape_timestamp": 1796277566,
+      "last_scrape_timestamp": 1796366373,
       "price_readings": [
         [
           1793886473,
@@ -3174,9 +3178,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/mazda-mx-5-ID6IjfYe.html",
       "model": "mazda-mx-5",
       "first_seen": "2026-11-06",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "first_scrape_timestamp": 1793971900,
-      "last_scrape_timestamp": 1796277566,
+      "last_scrape_timestamp": 1796366373,
       "price_readings": [
         [
           1793971900,
@@ -3211,9 +3215,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/mazda-mx-5-ID6IjoUJ.html",
       "model": "mazda-mx-5",
       "first_seen": "2026-11-08",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "first_scrape_timestamp": 1794141168,
-      "last_scrape_timestamp": 1796277566,
+      "last_scrape_timestamp": 1796366373,
       "price_readings": [
         [
           1794141168,
@@ -3246,9 +3250,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/mazda-mx-5-ID6IjAYD.html",
       "model": "mazda-mx-5",
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "first_scrape_timestamp": 1794403201,
-      "last_scrape_timestamp": 1796277566,
+      "last_scrape_timestamp": 1796366373,
       "price_readings": [
         [
           1794403201,
@@ -3283,9 +3287,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/mazda-mx-5-ID6IjHcF.html",
       "model": "mazda-mx-5",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "first_scrape_timestamp": 1794493429,
-      "last_scrape_timestamp": 1796277566,
+      "last_scrape_timestamp": 1796366373,
       "price_readings": [
         [
           1794493429,
@@ -3348,9 +3352,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/mazda-mx-5-ID6IkmrJ.html",
       "model": "mazda-mx-5",
       "first_seen": "2026-11-22",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "first_scrape_timestamp": 1795355515,
-      "last_scrape_timestamp": 1796277566,
+      "last_scrape_timestamp": 1796366373,
       "price_readings": [
         [
           1795355515,
@@ -3372,22 +3376,26 @@
       "internal_id": 94,
       "title": "Mazda MX-5 ST SKYACTIV-G 2.0 Homura",
       "initial_price": 168000,
-      "current_price": 168000,
+      "current_price": 164000,
       "year": 2024,
       "mileage": 4336,
       "url": "https://www.otomoto.pl/osobowe/oferta/mazda-mx-5-ID6Iku5A.html",
       "model": "mazda-mx-5",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "first_scrape_timestamp": 1795453159,
-      "last_scrape_timestamp": 1796277566,
+      "last_scrape_timestamp": 1796366373,
       "price_readings": [
         [
           1795453159,
           168000
+        ],
+        [
+          1796366373,
+          164000
         ]
       ],
-      "price_change": 0,
+      "price_change": -4000,
       "active": true,
       "version": "ST SKYACTIV-G 2.0 Homura",
       "short_description": "Mazda MX-5 Homura 184 KM | 4 336 km| FV23% | Możliwa cesja leasingu",
@@ -3411,9 +3419,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/mazda-mx-5-ID6IkxBl.html",
       "model": "mazda-mx-5",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "first_scrape_timestamp": 1795538839,
-      "last_scrape_timestamp": 1796277566,
+      "last_scrape_timestamp": 1796366373,
       "price_readings": [
         [
           1795538839,
@@ -3442,9 +3450,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/mazda-mx-5-ID6IkXbW.html",
       "model": "mazda-mx-5",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "first_scrape_timestamp": 1796061451,
-      "last_scrape_timestamp": 1796277566,
+      "last_scrape_timestamp": 1796366373,
       "price_readings": [
         [
           1796061451,
@@ -3460,6 +3468,70 @@
       "engine_capacity": 1998,
       "location": "Miedziana Góra",
       "created_at": "2026-11-29T23:10:25Z"
+    },
+    "6152065613": {
+      "id": "6152065613",
+      "internal_id": 97,
+      "title": "Mazda MX-5",
+      "initial_price": 113700,
+      "current_price": 113700,
+      "year": 2023,
+      "mileage": 19000,
+      "url": "https://www.otomoto.pl/osobowe/oferta/mazda-mx-5-OLX_ID6IlriJ.html",
+      "model": "mazda-mx-5",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "first_scrape_timestamp": 1796366373,
+      "last_scrape_timestamp": 1796366373,
+      "price_readings": [
+        [
+          1796366373,
+          113700
+        ]
+      ],
+      "price_change": 0,
+      "active": true,
+      "short_description": "Mazda MX-5 2023 2.0 184 km Exclusive-Line cesja leasingu",
+      "fuel_type": "petrol",
+      "gearbox": "manual",
+      "engine_power": 184,
+      "engine_capacity": 2000,
+      "country": "pl",
+      "country_label": "Polska",
+      "location": "Opoczno",
+      "created_at": "2026-12-02T21:33:14Z"
+    },
+    "6152060241": {
+      "id": "6152060241",
+      "internal_id": 98,
+      "title": "Mazda MX-5",
+      "initial_price": 114900,
+      "current_price": 114900,
+      "year": 2023,
+      "mileage": 50600,
+      "url": "https://www.otomoto.pl/osobowe/oferta/mazda-mx-5-OLX_ID6IlpU5.html",
+      "model": "mazda-mx-5",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "first_scrape_timestamp": 1796366373,
+      "last_scrape_timestamp": 1796366373,
+      "price_readings": [
+        [
+          1796366373,
+          114900
+        ]
+      ],
+      "price_change": 0,
+      "active": true,
+      "short_description": "Mazda MX-5, FVat 23%, 2.0 SKyACTIV, Salon POLSKA Cena Zimowa !",
+      "fuel_type": "petrol",
+      "gearbox": "manual",
+      "engine_power": 184,
+      "engine_capacity": 1998,
+      "country": "pl",
+      "country_label": "Polska",
+      "location": "Bydgoszcz",
+      "created_at": "2026-12-02T18:09:40Z"
     }
   }
 }
