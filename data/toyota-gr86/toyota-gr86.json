@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-04T06:39:36.551965",
+    "last_updated": "2026-12-05T14:58:59.196969",
     "total_listings": 26,
     "model": "toyota-gr86"
   },
@@ -598,9 +598,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/toyota-gr86-ID6IhN9a.html",
       "model": "toyota-gr86",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1793275368,
-      "last_scrape_timestamp": 1796366376,
+      "last_scrape_timestamp": 1796482739,
       "price_readings": [
         [
           1793275368,
@@ -743,9 +743,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/toyota-gr86-ID6IhEPY.html",
       "model": "toyota-gr86",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1794577412,
-      "last_scrape_timestamp": 1796366376,
+      "last_scrape_timestamp": 1796482739,
       "price_readings": [
         [
           1794577412,
@@ -776,9 +776,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/toyota-gr86-ID6IjToT.html",
       "model": "toyota-gr86",
       "first_seen": "2026-11-15",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1794748520,
-      "last_scrape_timestamp": 1796366376,
+      "last_scrape_timestamp": 1796482739,
       "price_readings": [
         [
           1794748520,
@@ -808,9 +808,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/toyota-gr86-ID6IlkO4.html",
       "model": "toyota-gr86",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1796277569,
-      "last_scrape_timestamp": 1796366376,
+      "last_scrape_timestamp": 1796482739,
       "price_readings": [
         [
           1796277569,
@@ -841,9 +841,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/toyota-gr86-ID6Ilu26.html",
       "model": "toyota-gr86",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "first_scrape_timestamp": 1796366376,
-      "last_scrape_timestamp": 1796366376,
+      "last_scrape_timestamp": 1796482739,
       "price_readings": [
         [
           1796366376,
