@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_updated": "2026-12-06T14:58:26.541647",
-    "total_listings": 26,
+    "last_updated": "2026-12-07T18:01:14.331820",
+    "total_listings": 27,
     "model": "toyota-gr86"
   },
   "listings": {
@@ -565,9 +565,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/toyota-gr86-ID6Ii7FR.html",
       "model": "toyota-gr86",
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "first_scrape_timestamp": 1792666565,
-      "last_scrape_timestamp": 1796569106,
+      "last_scrape_timestamp": 1796666474,
       "price_readings": [
         [
           1792666565,
@@ -598,9 +598,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/toyota-gr86-ID6IhN9a.html",
       "model": "toyota-gr86",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "first_scrape_timestamp": 1793275368,
-      "last_scrape_timestamp": 1796569106,
+      "last_scrape_timestamp": 1796666474,
       "price_readings": [
         [
           1793275368,
@@ -743,9 +743,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/toyota-gr86-ID6IhEPY.html",
       "model": "toyota-gr86",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "first_scrape_timestamp": 1794577412,
-      "last_scrape_timestamp": 1796569106,
+      "last_scrape_timestamp": 1796666474,
       "price_readings": [
         [
           1794577412,
@@ -776,9 +776,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/toyota-gr86-ID6IjToT.html",
       "model": "toyota-gr86",
       "first_seen": "2026-11-15",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "first_scrape_timestamp": 1794748520,
-      "last_scrape_timestamp": 1796569106,
+      "last_scrape_timestamp": 1796666474,
       "price_readings": [
         [
           1794748520,
@@ -802,23 +802,27 @@
       "internal_id": 25,
       "title": "Toyota GR86 Pure",
       "initial_price": 45000,
-      "current_price": 45000,
+      "current_price": 45001,
       "year": 2023,
       "mileage": 41010,
       "url": "https://www.otomoto.pl/osobowe/oferta/toyota-gr86-ID6IlkO4.html",
       "model": "toyota-gr86",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-07",
       "first_scrape_timestamp": 1796277569,
-      "last_scrape_timestamp": 1796482739,
+      "last_scrape_timestamp": 1796666474,
       "price_readings": [
         [
           1796277569,
           45000
+        ],
+        [
+          1796666474,
+          45001
         ]
       ],
-      "price_change": 0,
-      "active": false,
+      "price_change": 1,
+      "active": true,
       "version": "Pure",
       "short_description": "Pierwszy właściciel, stan idealny, dużo serwisów",
       "fuel_type": "petrol",
@@ -828,7 +832,7 @@
       "country": "usa",
       "country_label": "Stany Zjednoczone",
       "location": "Warszawa",
-      "created_at": "2026-12-02T10:48:02Z"
+      "created_at": "2026-12-07T13:14:52Z"
     },
     "6152076114": {
       "id": "6152076114",
@@ -841,9 +845,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/toyota-gr86-ID6Ilu26.html",
       "model": "toyota-gr86",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "first_scrape_timestamp": 1796366376,
-      "last_scrape_timestamp": 1796569106,
+      "last_scrape_timestamp": 1796666474,
       "price_readings": [
         [
           1796366376,
@@ -859,6 +863,36 @@
       "engine_capacity": 2387,
       "location": "Wyszków",
       "created_at": "2026-12-03T06:00:23Z"
+    },
+    "6152088769": {
+      "id": "6152088769",
+      "internal_id": 27,
+      "title": "Toyota GR86",
+      "initial_price": 70000,
+      "current_price": 70000,
+      "year": 2020,
+      "mileage": 78000,
+      "url": "https://www.otomoto.pl/osobowe/oferta/toyota-gr86-OLX_ID6Ilxkd.html",
+      "model": "toyota-gr86",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "first_scrape_timestamp": 1796666474,
+      "last_scrape_timestamp": 1796666474,
+      "price_readings": [
+        [
+          1796666474,
+          70000
+        ]
+      ],
+      "price_change": 0,
+      "active": true,
+      "short_description": "Toyota gt86 2020r, manual",
+      "fuel_type": "petrol",
+      "gearbox": "manual",
+      "engine_power": 205,
+      "engine_capacity": 2000,
+      "location": "Nowy Targ",
+      "created_at": "2026-12-06T09:27:43Z"
     }
   }
 }
