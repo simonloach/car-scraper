@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-07T18:01:11.807741",
+    "last_updated": "2026-12-08T17:30:06.757771",
     "total_listings": 99,
     "model": "mazda-mx-5"
   },
@@ -1470,7 +1470,7 @@
         ]
       ],
       "price_change": 5000,
-      "active": true,
+      "active": false,
       "short_description": "Mazda MX-5 ND RF 225 KM, 250 Nm, dla wysokich",
       "fuel_type": "petrol",
       "gearbox": "manual",
@@ -2351,9 +2351,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/mazda-mx-5-ID6Iedxc.html",
       "model": "mazda-mx-5",
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "first_scrape_timestamp": 1788431328,
-      "last_scrape_timestamp": 1796666471,
+      "last_scrape_timestamp": 1796751006,
       "price_readings": [
         [
           1788431328,
@@ -2788,9 +2788,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/mazda-mx-5-ID6Ihja0.html",
       "model": "mazda-mx-5",
       "first_seen": "2026-10-12",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "first_scrape_timestamp": 1791813803,
-      "last_scrape_timestamp": 1796666471,
+      "last_scrape_timestamp": 1796751006,
       "price_readings": [
         [
           1791813803,
@@ -3147,9 +3147,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/mazda-mx-5-ID6IjdSB.html",
       "model": "mazda-mx-5",
       "first_seen": "2026-11-05",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "first_scrape_timestamp": 1793886473,
-      "last_scrape_timestamp": 1796666471,
+      "last_scrape_timestamp": 1796751006,
       "price_readings": [
         [
           1793886473,
@@ -3215,9 +3215,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/mazda-mx-5-ID6IjoUJ.html",
       "model": "mazda-mx-5",
       "first_seen": "2026-11-08",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "first_scrape_timestamp": 1794141168,
-      "last_scrape_timestamp": 1796666471,
+      "last_scrape_timestamp": 1796751006,
       "price_readings": [
         [
           1794141168,
@@ -3250,9 +3250,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/mazda-mx-5-ID6IjAYD.html",
       "model": "mazda-mx-5",
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "first_scrape_timestamp": 1794403201,
-      "last_scrape_timestamp": 1796666471,
+      "last_scrape_timestamp": 1796751006,
       "price_readings": [
         [
           1794403201,
@@ -3287,9 +3287,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/mazda-mx-5-ID6IjHcF.html",
       "model": "mazda-mx-5",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "first_scrape_timestamp": 1794493429,
-      "last_scrape_timestamp": 1796666471,
+      "last_scrape_timestamp": 1796751006,
       "price_readings": [
         [
           1794493429,
@@ -3352,9 +3352,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/mazda-mx-5-ID6IkmrJ.html",
       "model": "mazda-mx-5",
       "first_seen": "2026-11-22",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "first_scrape_timestamp": 1795355515,
-      "last_scrape_timestamp": 1796666471,
+      "last_scrape_timestamp": 1796751006,
       "price_readings": [
         [
           1795355515,
@@ -3382,9 +3382,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/mazda-mx-5-ID6Iku5A.html",
       "model": "mazda-mx-5",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "first_scrape_timestamp": 1795453159,
-      "last_scrape_timestamp": 1796666471,
+      "last_scrape_timestamp": 1796751006,
       "price_readings": [
         [
           1795453159,
@@ -3419,9 +3419,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/mazda-mx-5-ID6IkxBl.html",
       "model": "mazda-mx-5",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "first_scrape_timestamp": 1795538839,
-      "last_scrape_timestamp": 1796666471,
+      "last_scrape_timestamp": 1796751006,
       "price_readings": [
         [
           1795538839,
@@ -3450,9 +3450,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/mazda-mx-5-ID6IkXbW.html",
       "model": "mazda-mx-5",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "first_scrape_timestamp": 1796061451,
-      "last_scrape_timestamp": 1796666471,
+      "last_scrape_timestamp": 1796751006,
       "price_readings": [
         [
           1796061451,
@@ -3548,9 +3548,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/mazda-mx-5-ID6IlG47.html",
       "model": "mazda-mx-5",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "first_scrape_timestamp": 1796666471,
-      "last_scrape_timestamp": 1796666471,
+      "last_scrape_timestamp": 1796751006,
       "price_readings": [
         [
           1796666471,
