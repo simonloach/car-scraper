@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-08T17:30:08.396504",
+    "last_updated": "2026-12-09T19:47:07.563841",
     "total_listings": 15,
     "model": "toyota-supra"
   },
@@ -227,15 +227,15 @@
       "internal_id": 6,
       "title": "Toyota Supra GR 3.0 Legend",
       "initial_price": 210000,
-      "current_price": 199999,
+      "current_price": 194999,
       "year": 2022,
       "mileage": 57000,
       "url": "https://www.otomoto.pl/osobowe/oferta/toyota-supra-ID6I5rlG.html",
       "model": "toyota-supra",
       "first_seen": "2026-06-19",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "first_scrape_timestamp": 1781895792,
-      "last_scrape_timestamp": 1796751008,
+      "last_scrape_timestamp": 1796845627,
       "price_readings": [
         [
           1781895792,
@@ -244,9 +244,13 @@
         [
           1790941233,
           199999
+        ],
+        [
+          1796845627,
+          194999
         ]
       ],
-      "price_change": -10001,
+      "price_change": -5000,
       "active": true,
       "version": "GR 3.0 Legend",
       "fuel_type": "petrol",
@@ -561,9 +565,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/toyota-supra-ID6IgReo.html",
       "model": "toyota-supra",
       "first_seen": "2026-10-06",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "first_scrape_timestamp": 1791289917,
-      "last_scrape_timestamp": 1796751008,
+      "last_scrape_timestamp": 1796845627,
       "price_readings": [
         [
           1791289917,
