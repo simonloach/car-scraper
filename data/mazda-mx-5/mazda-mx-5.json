@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-10T21:43:12.887242",
+    "last_updated": "2026-12-11T22:43:14.949702",
     "total_listings": 100,
     "model": "mazda-mx-5"
   },
@@ -2351,9 +2351,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/mazda-mx-5-ID6Iedxc.html",
       "model": "mazda-mx-5",
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "first_scrape_timestamp": 1788431328,
-      "last_scrape_timestamp": 1796938992,
+      "last_scrape_timestamp": 1797028994,
       "price_readings": [
         [
           1788431328,
@@ -2788,9 +2788,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/mazda-mx-5-ID6Ihja0.html",
       "model": "mazda-mx-5",
       "first_seen": "2026-10-12",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "first_scrape_timestamp": 1791813803,
-      "last_scrape_timestamp": 1796938992,
+      "last_scrape_timestamp": 1797028994,
       "price_readings": [
         [
           1791813803,
@@ -3147,9 +3147,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/mazda-mx-5-ID6IjdSB.html",
       "model": "mazda-mx-5",
       "first_seen": "2026-11-05",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "first_scrape_timestamp": 1793886473,
-      "last_scrape_timestamp": 1796938992,
+      "last_scrape_timestamp": 1797028994,
       "price_readings": [
         [
           1793886473,
@@ -3215,9 +3215,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/mazda-mx-5-ID6IjoUJ.html",
       "model": "mazda-mx-5",
       "first_seen": "2026-11-08",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "first_scrape_timestamp": 1794141168,
-      "last_scrape_timestamp": 1796938992,
+      "last_scrape_timestamp": 1797028994,
       "price_readings": [
         [
           1794141168,
@@ -3287,9 +3287,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/mazda-mx-5-ID6IjHcF.html",
       "model": "mazda-mx-5",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "first_scrape_timestamp": 1794493429,
-      "last_scrape_timestamp": 1796938992,
+      "last_scrape_timestamp": 1797028994,
       "price_readings": [
         [
           1794493429,
@@ -3352,9 +3352,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/mazda-mx-5-ID6IkmrJ.html",
       "model": "mazda-mx-5",
       "first_seen": "2026-11-22",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "first_scrape_timestamp": 1795355515,
-      "last_scrape_timestamp": 1796938992,
+      "last_scrape_timestamp": 1797028994,
       "price_readings": [
         [
           1795355515,
@@ -3382,9 +3382,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/mazda-mx-5-ID6Iku5A.html",
       "model": "mazda-mx-5",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "first_scrape_timestamp": 1795453159,
-      "last_scrape_timestamp": 1796938992,
+      "last_scrape_timestamp": 1797028994,
       "price_readings": [
         [
           1795453159,
@@ -3429,7 +3429,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "version": "RF SKYACTIV-G 2.0 Homura",
       "short_description": "Mazda MX-5 RF 2.0 184 KM Homura | Polift ND3 | Gwarancja 07.2030 | PPF",
       "fuel_type": "petrol",
@@ -3444,15 +3444,15 @@
       "internal_id": 96,
       "title": "Mazda MX-5",
       "initial_price": 76900,
-      "current_price": 75900,
+      "current_price": 73900,
       "year": 2022,
       "mileage": 28285,
       "url": "https://www.otomoto.pl/osobowe/oferta/mazda-mx-5-ID6IkXbW.html",
       "model": "mazda-mx-5",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "first_scrape_timestamp": 1796061451,
-      "last_scrape_timestamp": 1796938992,
+      "last_scrape_timestamp": 1797028994,
       "price_readings": [
         [
           1796061451,
@@ -3461,9 +3461,13 @@
         [
           1796482736,
           75900
+        ],
+        [
+          1797028994,
+          73900
         ]
       ],
-      "price_change": -1000,
+      "price_change": -2000,
       "active": true,
       "short_description": "2.0 Benzyna 184KM",
       "fuel_type": "petrol",
@@ -3484,9 +3488,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/mazda-mx-5-OLX_ID6IlriJ.html",
       "model": "mazda-mx-5",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-11",
       "first_scrape_timestamp": 1796366373,
-      "last_scrape_timestamp": 1796845626,
+      "last_scrape_timestamp": 1797028994,
       "price_readings": [
         [
           1796366373,
@@ -3494,7 +3498,7 @@
         ]
       ],
       "price_change": 0,
-      "active": false,
+      "active": true,
       "short_description": "Mazda MX-5 2023 2.0 184 km Exclusive-Line cesja leasingu",
       "fuel_type": "petrol",
       "gearbox": "manual",
@@ -3548,9 +3552,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/mazda-mx-5-ID6IlG47.html",
       "model": "mazda-mx-5",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "first_scrape_timestamp": 1796666471,
-      "last_scrape_timestamp": 1796938992,
+      "last_scrape_timestamp": 1797028994,
       "price_readings": [
         [
           1796666471,
@@ -3560,7 +3564,7 @@
       "price_change": 0,
       "active": true,
       "version": "RF SKYACTIV-G 184 Sports-Line",
-      "short_description": "2.0 184KM Niski Przebieg Zarejestrowana w Polsce Skóra Led 2019 Rok!",
+      "short_description": "2.0 184KM Niski Przebieg REZERWACJA DO DNIA 18.12.2026!",
       "fuel_type": "petrol",
       "gearbox": "manual",
       "engine_power": 184,
@@ -3581,9 +3585,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/mazda-mx-5-ID6Im8IY.html",
       "model": "mazda-mx-5",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "first_scrape_timestamp": 1796938992,
-      "last_scrape_timestamp": 1796938992,
+      "last_scrape_timestamp": 1797028994,
       "price_readings": [
         [
           1796938992,
