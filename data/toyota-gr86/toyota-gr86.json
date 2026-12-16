@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-16T01:47:18.450829",
+    "last_updated": "2026-12-16T16:32:47.676520",
     "total_listings": 27,
     "model": "toyota-gr86"
   },
@@ -567,7 +567,7 @@
       "first_seen": "2026-10-22",
       "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1792666565,
-      "last_scrape_timestamp": 1797385638,
+      "last_scrape_timestamp": 1797438767,
       "price_readings": [
         [
           1792666565,
@@ -600,7 +600,7 @@
       "first_seen": "2026-10-29",
       "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1793275368,
-      "last_scrape_timestamp": 1797385638,
+      "last_scrape_timestamp": 1797438767,
       "price_readings": [
         [
           1793275368,
@@ -810,7 +810,7 @@
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1796277569,
-      "last_scrape_timestamp": 1797385638,
+      "last_scrape_timestamp": 1797438767,
       "price_readings": [
         [
           1796277569,
@@ -847,7 +847,7 @@
       "first_seen": "2026-12-04",
       "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1796366376,
-      "last_scrape_timestamp": 1797385638,
+      "last_scrape_timestamp": 1797438767,
       "price_readings": [
         [
           1796366376,

@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_updated": "2026-12-16T01:47:15.437632",
-    "total_listings": 103,
+    "last_updated": "2026-12-16T16:32:44.598939",
+    "total_listings": 104,
     "model": "mazda-mx-5"
   },
   "listings": {
@@ -2353,7 +2353,7 @@
       "first_seen": "2026-09-03",
       "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1788431328,
-      "last_scrape_timestamp": 1797385635,
+      "last_scrape_timestamp": 1797438764,
       "price_readings": [
         [
           1788431328,
@@ -2718,23 +2718,27 @@
       "internal_id": 74,
       "title": "Mazda MX-5",
       "initial_price": 140000,
-      "current_price": 140000,
+      "current_price": 136000,
       "year": 2022,
       "mileage": 30000,
       "url": "https://www.otomoto.pl/osobowe/oferta/mazda-mx-5-OLX_ID6Ihdx5.html",
       "model": "mazda-mx-5",
       "first_seen": "2026-10-10",
-      "last_seen": "2026-11-08",
+      "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1791632467,
-      "last_scrape_timestamp": 1794141168,
+      "last_scrape_timestamp": 1797438764,
       "price_readings": [
         [
           1791632467,
           140000
+        ],
+        [
+          1797438764,
+          136000
         ]
       ],
-      "price_change": 0,
-      "active": false,
+      "price_change": -4000,
+      "active": true,
       "short_description": "Mazda MX-5 2.0 ND RF 2022, salon PL, gwarancja, Recaro, Bose, BBS - po serwisie",
       "fuel_type": "petrol",
       "gearbox": "manual",
@@ -2743,7 +2747,7 @@
       "country": "pl",
       "country_label": "Polska",
       "location": "Warszawa",
-      "created_at": "2026-11-03T14:02:32Z"
+      "created_at": "2026-12-16T14:37:46Z"
     },
     "6151071786": {
       "id": "6151071786",
@@ -2790,7 +2794,7 @@
       "first_seen": "2026-10-12",
       "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1791813803,
-      "last_scrape_timestamp": 1797385635,
+      "last_scrape_timestamp": 1797438764,
       "price_readings": [
         [
           1791813803,
@@ -3149,7 +3153,7 @@
       "first_seen": "2026-11-05",
       "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1793886473,
-      "last_scrape_timestamp": 1797385635,
+      "last_scrape_timestamp": 1797438764,
       "price_readings": [
         [
           1793886473,
@@ -3217,7 +3221,7 @@
       "first_seen": "2026-11-08",
       "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1794141168,
-      "last_scrape_timestamp": 1797385635,
+      "last_scrape_timestamp": 1797438764,
       "price_readings": [
         [
           1794141168,
@@ -3289,7 +3293,7 @@
       "first_seen": "2026-11-12",
       "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1794493429,
-      "last_scrape_timestamp": 1797385635,
+      "last_scrape_timestamp": 1797438764,
       "price_readings": [
         [
           1794493429,
@@ -3354,7 +3358,7 @@
       "first_seen": "2026-11-22",
       "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1795355515,
-      "last_scrape_timestamp": 1797385635,
+      "last_scrape_timestamp": 1797438764,
       "price_readings": [
         [
           1795355515,
@@ -3384,7 +3388,7 @@
       "first_seen": "2026-11-23",
       "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1795453159,
-      "last_scrape_timestamp": 1797385635,
+      "last_scrape_timestamp": 1797438764,
       "price_readings": [
         [
           1795453159,
@@ -3452,7 +3456,7 @@
       "first_seen": "2026-11-30",
       "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1796061451,
-      "last_scrape_timestamp": 1797385635,
+      "last_scrape_timestamp": 1797438764,
       "price_readings": [
         [
           1796061451,
@@ -3498,7 +3502,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "short_description": "Mazda MX-5 2023 2.0 184 km Exclusive-Line cesja leasingu",
       "fuel_type": "petrol",
       "gearbox": "manual",
@@ -3554,7 +3558,7 @@
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1796666471,
-      "last_scrape_timestamp": 1797385635,
+      "last_scrape_timestamp": 1797438764,
       "price_readings": [
         [
           1796666471,
@@ -3587,7 +3591,7 @@
       "first_seen": "2026-12-10",
       "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1796938992,
-      "last_scrape_timestamp": 1797385635,
+      "last_scrape_timestamp": 1797438764,
       "price_readings": [
         [
           1796938992,
@@ -3618,7 +3622,7 @@
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1797194534,
-      "last_scrape_timestamp": 1797385635,
+      "last_scrape_timestamp": 1797438764,
       "price_readings": [
         [
           1797194534,
@@ -3648,7 +3652,7 @@
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1797293030,
-      "last_scrape_timestamp": 1797385635,
+      "last_scrape_timestamp": 1797438764,
       "price_readings": [
         [
           1797293030,
@@ -3678,7 +3682,7 @@
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1797293030,
-      "last_scrape_timestamp": 1797385635,
+      "last_scrape_timestamp": 1797438764,
       "price_readings": [
         [
           1797293030,
@@ -3696,6 +3700,37 @@
       "country_label": "Polska",
       "location": "Rzeszów",
       "created_at": "2026-12-14T21:36:43Z"
+    },
+    "6152350278": {
+      "id": "6152350278",
+      "internal_id": 104,
+      "title": "Mazda MX-5 SKYACTIV-G 184 Sports-Line",
+      "initial_price": 32000,
+      "current_price": 32000,
+      "year": 2016,
+      "mileage": 63504,
+      "url": "https://www.otomoto.pl/osobowe/oferta/mazda-mx-5-ID6ImDm6.html",
+      "model": "mazda-mx-5",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "first_scrape_timestamp": 1797438764,
+      "last_scrape_timestamp": 1797438764,
+      "price_readings": [
+        [
+          1797438764,
+          32000
+        ]
+      ],
+      "price_change": 0,
+      "active": true,
+      "version": "SKYACTIV-G 184 Sports-Line",
+      "short_description": "manual | 184 KM | napęd na tył (RWD) | lekki roadster | import USA",
+      "fuel_type": "petrol",
+      "gearbox": "manual",
+      "engine_power": 184,
+      "engine_capacity": 1998,
+      "location": "Łódź",
+      "created_at": "2026-12-16T14:16:18Z"
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-16T01:47:14.118685",
+    "last_updated": "2026-12-16T16:32:42.989791",
     "total_listings": 262,
     "model": "lexus-lc"
   },
@@ -4291,7 +4291,7 @@
       "first_seen": "2026-06-21",
       "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1781994362,
-      "last_scrape_timestamp": 1797385634,
+      "last_scrape_timestamp": 1797438762,
       "price_readings": [
         [
           1781994362,
@@ -4332,7 +4332,7 @@
       "first_seen": "2026-06-21",
       "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1781994362,
-      "last_scrape_timestamp": 1797385634,
+      "last_scrape_timestamp": 1797438762,
       "price_readings": [
         [
           1781994362,
@@ -4404,7 +4404,7 @@
       "first_seen": "2026-06-21",
       "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1781994362,
-      "last_scrape_timestamp": 1797385634,
+      "last_scrape_timestamp": 1797438762,
       "price_readings": [
         [
           1781994362,
@@ -4443,7 +4443,7 @@
       "first_seen": "2026-06-21",
       "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1781994362,
-      "last_scrape_timestamp": 1797385634,
+      "last_scrape_timestamp": 1797438762,
       "price_readings": [
         [
           1781994362,
@@ -5001,7 +5001,7 @@
       "first_seen": "2026-06-22",
       "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1782149252,
-      "last_scrape_timestamp": 1797385634,
+      "last_scrape_timestamp": 1797438762,
       "price_readings": [
         [
           1782149252,
@@ -5046,7 +5046,7 @@
       "first_seen": "2026-06-22",
       "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1782149252,
-      "last_scrape_timestamp": 1797385634,
+      "last_scrape_timestamp": 1797438762,
       "price_readings": [
         [
           1782149252,
@@ -5085,7 +5085,7 @@
       "first_seen": "2026-06-22",
       "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1782149252,
-      "last_scrape_timestamp": 1797385634,
+      "last_scrape_timestamp": 1797438762,
       "price_readings": [
         [
           1782149252,
@@ -5781,7 +5781,7 @@
       "internal_id": 253,
       "title": "Lexus LC 500 Prestige",
       "initial_price": 679900,
-      "current_price": 649900,
+      "current_price": 627900,
       "year": 2024,
       "mileage": 43096,
       "url": "https://www.otomoto.pl/osobowe/oferta/lexus-lc-ID6I9Q8I.html",
@@ -5789,7 +5789,7 @@
       "first_seen": "2026-07-15",
       "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1784102032,
-      "last_scrape_timestamp": 1797385634,
+      "last_scrape_timestamp": 1797438762,
       "price_readings": [
         [
           1784102032,
@@ -5802,9 +5802,13 @@
         [
           1792060708,
           649900
+        ],
+        [
+          1797438762,
+          627900
         ]
       ],
-      "price_change": -20000,
+      "price_change": -22000,
       "active": true,
       "version": "500 Prestige",
       "short_description": "LC500 | VAT 23% | Salon PL | 1 właściciel | Serwisowany w ASO | Polift",
@@ -5830,7 +5834,7 @@
       "first_seen": "2026-07-21",
       "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1784621523,
-      "last_scrape_timestamp": 1797385634,
+      "last_scrape_timestamp": 1797438762,
       "price_readings": [
         [
           1784621523,
@@ -6671,7 +6675,7 @@
       "first_seen": "2026-09-17",
       "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1789641888,
-      "last_scrape_timestamp": 1797385634,
+      "last_scrape_timestamp": 1797438762,
       "price_readings": [
         [
           1789641888,
@@ -6800,7 +6804,7 @@
       "first_seen": "2026-10-01",
       "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1790856636,
-      "last_scrape_timestamp": 1797385634,
+      "last_scrape_timestamp": 1797438762,
       "price_readings": [
         [
           1790856636,
@@ -7030,7 +7034,7 @@
       "first_seen": "2026-10-25",
       "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1792924139,
-      "last_scrape_timestamp": 1797385634,
+      "last_scrape_timestamp": 1797438762,
       "price_readings": [
         [
           1792924139,
@@ -7262,7 +7266,7 @@
       "first_seen": "2026-11-10",
       "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1794319321,
-      "last_scrape_timestamp": 1797385634,
+      "last_scrape_timestamp": 1797438762,
       "price_readings": [
         [
           1794319321,
@@ -7329,7 +7333,7 @@
       "first_seen": "2026-11-18",
       "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1795013617,
-      "last_scrape_timestamp": 1797385634,
+      "last_scrape_timestamp": 1797438762,
       "price_readings": [
         [
           1795013617,
@@ -7366,7 +7370,7 @@
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1795269496,
-      "last_scrape_timestamp": 1797385634,
+      "last_scrape_timestamp": 1797438762,
       "price_readings": [
         [
           1795269496,
@@ -7397,7 +7401,7 @@
       "first_seen": "2026-12-05",
       "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1796482735,
-      "last_scrape_timestamp": 1797385634,
+      "last_scrape_timestamp": 1797438762,
       "price_readings": [
         [
           1796482735,
@@ -7428,7 +7432,7 @@
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1796666470,
-      "last_scrape_timestamp": 1797385634,
+      "last_scrape_timestamp": 1797438762,
       "price_readings": [
         [
           1796666470,
@@ -7460,7 +7464,7 @@
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1796666470,
-      "last_scrape_timestamp": 1797385634,
+      "last_scrape_timestamp": 1797438762,
       "price_readings": [
         [
           1796666470,
@@ -7490,7 +7494,7 @@
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1796751005,
-      "last_scrape_timestamp": 1797385634,
+      "last_scrape_timestamp": 1797438762,
       "price_readings": [
         [
           1796751005,
@@ -7522,7 +7526,7 @@
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1797110575,
-      "last_scrape_timestamp": 1797385634,
+      "last_scrape_timestamp": 1797438762,
       "price_readings": [
         [
           1797110575,
@@ -7552,7 +7556,7 @@
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1797110575,
-      "last_scrape_timestamp": 1797385634,
+      "last_scrape_timestamp": 1797438762,
       "price_readings": [
         [
           1797110575,
@@ -7583,7 +7587,7 @@
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1797385634,
-      "last_scrape_timestamp": 1797385634,
+      "last_scrape_timestamp": 1797438762,
       "price_readings": [
         [
           1797385634,
