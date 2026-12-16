@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_updated": "2026-12-15T00:03:49.077012",
-    "total_listings": 261,
+    "last_updated": "2026-12-16T01:47:14.118685",
+    "total_listings": 262,
     "model": "lexus-lc"
   },
   "listings": {
@@ -4289,9 +4289,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/lexus-lc-ID6HnvoR.html",
       "model": "lexus-lc",
       "first_seen": "2026-06-21",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1781994362,
-      "last_scrape_timestamp": 1797293029,
+      "last_scrape_timestamp": 1797385634,
       "price_readings": [
         [
           1781994362,
@@ -4330,9 +4330,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/lexus-lc-ID6HjhwJ.html",
       "model": "lexus-lc",
       "first_seen": "2026-06-21",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1781994362,
-      "last_scrape_timestamp": 1797293029,
+      "last_scrape_timestamp": 1797385634,
       "price_readings": [
         [
           1781994362,
@@ -4402,9 +4402,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/lexus-lc-ID6HxYhz.html",
       "model": "lexus-lc",
       "first_seen": "2026-06-21",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1781994362,
-      "last_scrape_timestamp": 1797293029,
+      "last_scrape_timestamp": 1797385634,
       "price_readings": [
         [
           1781994362,
@@ -4441,9 +4441,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/lexus-lc-ID6HXLyC.html",
       "model": "lexus-lc",
       "first_seen": "2026-06-21",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1781994362,
-      "last_scrape_timestamp": 1797293029,
+      "last_scrape_timestamp": 1797385634,
       "price_readings": [
         [
           1781994362,
@@ -4999,9 +4999,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/lexus-lc-ID6GV62J.html",
       "model": "lexus-lc",
       "first_seen": "2026-06-22",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1782149252,
-      "last_scrape_timestamp": 1797293029,
+      "last_scrape_timestamp": 1797385634,
       "price_readings": [
         [
           1782149252,
@@ -5038,15 +5038,15 @@
       "internal_id": 230,
       "title": "Lexus LC",
       "initial_price": 274000,
-      "current_price": 269000,
+      "current_price": 265000,
       "year": 2017,
       "mileage": 130000,
       "url": "https://www.otomoto.pl/osobowe/oferta/lexus-lc-ID6GWjop.html",
       "model": "lexus-lc",
       "first_seen": "2026-06-22",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1782149252,
-      "last_scrape_timestamp": 1796751005,
+      "last_scrape_timestamp": 1797385634,
       "price_readings": [
         [
           1782149252,
@@ -5055,10 +5055,14 @@
         [
           1794235805,
           269000
+        ],
+        [
+          1797385634,
+          265000
         ]
       ],
-      "price_change": -5000,
-      "active": false,
+      "price_change": -4000,
+      "active": true,
       "version": "500h Prestige",
       "short_description": "bezwypadkowy faktura vat 23% zjawiskowy",
       "fuel_type": "hybrid",
@@ -5066,7 +5070,7 @@
       "engine_power": 299,
       "engine_capacity": 3456,
       "location": "Gorzów Wielkopolski",
-      "created_at": "2026-11-08T21:33:51Z"
+      "created_at": "2026-12-15T23:15:05Z"
     },
     "6148596129": {
       "id": "6148596129",
@@ -5079,9 +5083,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/lexus-lc-ID6I6SJj.html",
       "model": "lexus-lc",
       "first_seen": "2026-06-22",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1782149252,
-      "last_scrape_timestamp": 1797293029,
+      "last_scrape_timestamp": 1797385634,
       "price_readings": [
         [
           1782149252,
@@ -5783,9 +5787,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/lexus-lc-ID6I9Q8I.html",
       "model": "lexus-lc",
       "first_seen": "2026-07-15",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1784102032,
-      "last_scrape_timestamp": 1797293029,
+      "last_scrape_timestamp": 1797385634,
       "price_readings": [
         [
           1784102032,
@@ -5824,9 +5828,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/lexus-lc-ID6Iai63.html",
       "model": "lexus-lc",
       "first_seen": "2026-07-21",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1784621523,
-      "last_scrape_timestamp": 1797293029,
+      "last_scrape_timestamp": 1797385634,
       "price_readings": [
         [
           1784621523,
@@ -6665,9 +6669,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/lexus-lc-ID6Ifj2c.html",
       "model": "lexus-lc",
       "first_seen": "2026-09-17",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1789641888,
-      "last_scrape_timestamp": 1797293029,
+      "last_scrape_timestamp": 1797385634,
       "price_readings": [
         [
           1789641888,
@@ -6794,9 +6798,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/lexus-lc-ID6Igukr.html",
       "model": "lexus-lc",
       "first_seen": "2026-10-01",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1790856636,
-      "last_scrape_timestamp": 1797293029,
+      "last_scrape_timestamp": 1797385634,
       "price_readings": [
         [
           1790856636,
@@ -7024,9 +7028,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/lexus-lc-ID6Ih55d.html",
       "model": "lexus-lc",
       "first_seen": "2026-10-25",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1792924139,
-      "last_scrape_timestamp": 1797293029,
+      "last_scrape_timestamp": 1797385634,
       "price_readings": [
         [
           1792924139,
@@ -7256,9 +7260,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/lexus-lc-ID6Ijx7J.html",
       "model": "lexus-lc",
       "first_seen": "2026-11-10",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1794319321,
-      "last_scrape_timestamp": 1797293029,
+      "last_scrape_timestamp": 1797385634,
       "price_readings": [
         [
           1794319321,
@@ -7303,7 +7307,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "short_description": "LC 500 / RWD / niski przebieg",
       "fuel_type": "petrol",
       "gearbox": "automatic",
@@ -7323,9 +7327,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/lexus-lc-ID6Ik4ht.html",
       "model": "lexus-lc",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1795013617,
-      "last_scrape_timestamp": 1797293029,
+      "last_scrape_timestamp": 1797385634,
       "price_readings": [
         [
           1795013617,
@@ -7360,9 +7364,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/lexus-lc-ID6IkisD.html",
       "model": "lexus-lc",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1795269496,
-      "last_scrape_timestamp": 1797293029,
+      "last_scrape_timestamp": 1797385634,
       "price_readings": [
         [
           1795269496,
@@ -7391,9 +7395,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/lexus-lc-ID6IlJso.html",
       "model": "lexus-lc",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1796482735,
-      "last_scrape_timestamp": 1797293029,
+      "last_scrape_timestamp": 1797385634,
       "price_readings": [
         [
           1796482735,
@@ -7422,9 +7426,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/lexus-lc-ID6IlQ8X.html",
       "model": "lexus-lc",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1796666470,
-      "last_scrape_timestamp": 1797293029,
+      "last_scrape_timestamp": 1797385634,
       "price_readings": [
         [
           1796666470,
@@ -7454,9 +7458,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/lexus-lc-OLX_ID6IlpNt.html",
       "model": "lexus-lc",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1796666470,
-      "last_scrape_timestamp": 1797293029,
+      "last_scrape_timestamp": 1797385634,
       "price_readings": [
         [
           1796666470,
@@ -7484,9 +7488,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/lexus-lc-ID6IlZ4k.html",
       "model": "lexus-lc",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1796751005,
-      "last_scrape_timestamp": 1797293029,
+      "last_scrape_timestamp": 1797385634,
       "price_readings": [
         [
           1796751005,
@@ -7516,9 +7520,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/lexus-lc-ID6ImhCs.html",
       "model": "lexus-lc",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1797110575,
-      "last_scrape_timestamp": 1797293029,
+      "last_scrape_timestamp": 1797385634,
       "price_readings": [
         [
           1797110575,
@@ -7546,9 +7550,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/lexus-lc-ID6ImhgI.html",
       "model": "lexus-lc",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "first_scrape_timestamp": 1797110575,
-      "last_scrape_timestamp": 1797293029,
+      "last_scrape_timestamp": 1797385634,
       "price_readings": [
         [
           1797110575,
@@ -7565,6 +7569,35 @@
       "engine_capacity": 4969,
       "location": "Krasnystaw",
       "created_at": "2026-12-12T13:54:28Z"
+    },
+    "6152309367": {
+      "id": "6152309367",
+      "internal_id": 307,
+      "title": "Lexus LC",
+      "initial_price": 159000,
+      "current_price": 159000,
+      "year": 2021,
+      "mileage": 61207,
+      "url": "https://www.otomoto.pl/osobowe/oferta/lexus-lc-ID6ImsIf.html",
+      "model": "lexus-lc",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "first_scrape_timestamp": 1797385634,
+      "last_scrape_timestamp": 1797385634,
+      "price_readings": [
+        [
+          1797385634,
+          159000
+        ]
+      ],
+      "price_change": 0,
+      "active": true,
+      "fuel_type": "petrol",
+      "gearbox": "automatic",
+      "engine_power": 477,
+      "engine_capacity": 4969,
+      "location": "Wrocław",
+      "created_at": "2026-12-15T15:02:17Z"
     }
   }
 }
