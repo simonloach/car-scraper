@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-18T11:50:33.913102",
+    "last_updated": "2026-12-19T11:18:15.692188",
     "total_listings": 15,
     "model": "toyota-supra"
   },
@@ -233,9 +233,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/toyota-supra-ID6I5rlG.html",
       "model": "toyota-supra",
       "first_seen": "2026-06-19",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "first_scrape_timestamp": 1781895792,
-      "last_scrape_timestamp": 1797594633,
+      "last_scrape_timestamp": 1797679095,
       "price_readings": [
         [
           1781895792,
@@ -565,9 +565,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/toyota-supra-ID6IgReo.html",
       "model": "toyota-supra",
       "first_seen": "2026-10-06",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "first_scrape_timestamp": 1791289917,
-      "last_scrape_timestamp": 1797594633,
+      "last_scrape_timestamp": 1797679095,
       "price_readings": [
         [
           1791289917,
