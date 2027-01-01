@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-31T13:44:15.683410",
+    "last_updated": "2027-01-01T14:17:25.306504",
     "total_listings": 29,
     "model": "toyota-gr86"
   },
@@ -565,9 +565,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/toyota-gr86-ID6Ii7FR.html",
       "model": "toyota-gr86",
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "first_scrape_timestamp": 1792666565,
-      "last_scrape_timestamp": 1798724655,
+      "last_scrape_timestamp": 1798813045,
       "price_readings": [
         [
           1792666565,
@@ -598,9 +598,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/toyota-gr86-ID6IhN9a.html",
       "model": "toyota-gr86",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "first_scrape_timestamp": 1793275368,
-      "last_scrape_timestamp": 1798724655,
+      "last_scrape_timestamp": 1798813045,
       "price_readings": [
         [
           1793275368,
@@ -853,9 +853,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/toyota-gr86-ID6Ilu26.html",
       "model": "toyota-gr86",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "first_scrape_timestamp": 1796366376,
-      "last_scrape_timestamp": 1798724655,
+      "last_scrape_timestamp": 1798813045,
       "price_readings": [
         [
           1796366376,
@@ -907,15 +907,15 @@
       "internal_id": 28,
       "title": "Toyota GR86",
       "initial_price": 125000,
-      "current_price": 129000,
+      "current_price": 119900,
       "year": 2025,
       "mileage": 9789,
       "url": "https://www.otomoto.pl/osobowe/oferta/toyota-gr86-ID6ImHUA.html",
       "model": "toyota-gr86",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "first_scrape_timestamp": 1797861360,
-      "last_scrape_timestamp": 1798724655,
+      "last_scrape_timestamp": 1798813045,
       "price_readings": [
         [
           1797861360,
@@ -924,9 +924,13 @@
         [
           1798470988,
           129000
+        ],
+        [
+          1798813045,
+          119900
         ]
       ],
-      "price_change": 4000,
+      "price_change": -9100,
       "active": true,
       "short_description": "Prawie Nowa | 2025 | 234 KM | Niski Przebieg |",
       "fuel_type": "petrol",
