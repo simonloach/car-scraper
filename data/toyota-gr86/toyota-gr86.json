@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2027-01-01T14:17:25.306504",
+    "last_updated": "2027-01-02T12:52:12.900245",
     "total_listings": 29,
     "model": "toyota-gr86"
   },
@@ -565,9 +565,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/toyota-gr86-ID6Ii7FR.html",
       "model": "toyota-gr86",
       "first_seen": "2026-10-22",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "first_scrape_timestamp": 1792666565,
-      "last_scrape_timestamp": 1798813045,
+      "last_scrape_timestamp": 1798894332,
       "price_readings": [
         [
           1792666565,
@@ -598,9 +598,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/toyota-gr86-ID6IhN9a.html",
       "model": "toyota-gr86",
       "first_seen": "2026-10-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "first_scrape_timestamp": 1793275368,
-      "last_scrape_timestamp": 1798813045,
+      "last_scrape_timestamp": 1798894332,
       "price_readings": [
         [
           1793275368,
@@ -863,7 +863,7 @@
         ]
       ],
       "price_change": 0,
-      "active": true,
+      "active": false,
       "short_description": "Premium Manual ProfiMotors",
       "fuel_type": "petrol",
       "gearbox": "manual",
@@ -913,9 +913,9 @@
       "url": "https://www.otomoto.pl/osobowe/oferta/toyota-gr86-ID6ImHUA.html",
       "model": "toyota-gr86",
       "first_seen": "2026-12-21",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "first_scrape_timestamp": 1797861360,
-      "last_scrape_timestamp": 1798813045,
+      "last_scrape_timestamp": 1798894332,
       "price_readings": [
         [
           1797861360,
